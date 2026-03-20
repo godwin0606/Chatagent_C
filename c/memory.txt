@@ -1,0 +1,24 @@
+User: Hello
+Bot : How can I assist you today?
+----------------------------------------
+User: Tell my name
+Bot : You haven't told me your name. You initially just said \
+----------------------------------------
+User: I am Godwin
+Bot : Nice to meet you, Godwin. Is there something I can help you with or would you like to chat?
+----------------------------------------
+User: Tell me who is the captain of RCB in 2016
+Bot : The captain of the Royal Challengers Bangalore (RCB) in 2016 was Virat Kohli.
+----------------------------------------
+User: thanks
+Bot : It was a brief conversation, Godwin. If you need anything else, feel free to ask. Have a great day!
+----------------------------------------
+User: ahh
+Bot : It looks like we're ending on an 'ahh' note. If you need anything or want to chat again, just let me know.
+----------------------------------------
+User: Tell my name
+Bot : Your name is Godwin.
+----------------------------------------
+User: bye
+Bot : Have a great day, Godwin.
+----------------------------------------
